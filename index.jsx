@@ -1,5 +1,4 @@
-import "devextreme/dist/css/dx.common.css";
-import "devextreme/dist/css/dx.light.compact.css";
+import "devextreme/dist/css/dx.fluent-next.blue.light.compact.css";
 
 import { createRoot } from 'react-dom/client';
 import { App } from "./App";
